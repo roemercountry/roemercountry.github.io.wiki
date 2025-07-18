@@ -4,6 +4,6 @@ Total supply : 21 million Roemer
 
 Hash Algorithm : SHA-256
 
-Mining Difficulty : Adjusted every 2016 blocks based on the time it took to find the previous 2016 blocks
+Mining Difficulty : Adjusted every 2016 blocks based on the time it took to find the previous 2016 blocks.
 
 Safety : The price of Roemer is backed by the Roemer Stablecoin Reserve ensuring 1 U.S. dollar matches the price of Roemer.
