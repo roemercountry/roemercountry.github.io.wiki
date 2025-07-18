@@ -1,1 +1,1 @@
-The Currency of Roemer has no premine and is backed by Stablescoins Tether (USDT) and USD Coin (USDC)
+The Currency of Roemer has no premine and is backed with The Roemer Stablecoin Reserve using Tether (USDT) and USD Coin (USDC)
