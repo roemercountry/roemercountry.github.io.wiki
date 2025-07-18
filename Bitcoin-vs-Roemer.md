@@ -1,4 +1,4 @@
-Roemer is a fork of the most popular cryptocurrency in the world Bitcoin. The only difference between the two currencies is Roemer is backed by Stablecoins Tether (USDT) and USD Coin (USDC) with weekly audits ensuring the currency is safe vs the U.S. dollar. While the price of Roemer can vary depending on mining difficulty and demand, The stablecoin reserve holds the equivalent amount of the price of Roemer.
+Roemer is a fork of the most popular cryptocurrency in the world Bitcoin. The only difference between the two currencies is Roemer is backed by Stablecoins Tether (USDT) and USD Coin (USDC) with weekly audits ensuring the currency is safe vs the U.S. dollar. While the price of Roemer can vary depending on mining difficulty and demand, The Stablecoin Reserve holds the equivalent amount of the price of Roemer.
 
 Total supply : 21 million Roemer
 
