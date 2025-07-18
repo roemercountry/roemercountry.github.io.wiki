@@ -1,5 +1,4 @@
-# ### The reason we choose SHA256 Algorithm over cryptonote for our cryptocurrency # ### 
-Overview
+The reason we choose SHA256 Algorithm over cryptonote for our cryptocurrency
 In Monero we've discovered and patched a critical bug that affects all CryptoNote-based cryptocurrencies, and allows for the creation of an unlimited number of coins in a way that is undetectable to an observer unless they know about the fatal flaw and can search for it.
 
 We patched it quite some time ago, and confirmed that the Monero blockchain had NEVER been exploited using this, but until the hard fork that we had a few weeks ago we were unsure as to whether or not the entire network had updated.
