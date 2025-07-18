@@ -1,1 +1,1 @@
-The Country of Roemer - All rights reserved
+Copyright © 2025 The Country of Roemer - All rights reserved. 
