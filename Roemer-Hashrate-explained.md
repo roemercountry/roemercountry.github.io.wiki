@@ -24,4 +24,4 @@ Mining Difficulty: The network automatically adjusts the mining difficulty based
 
 Example:
 
-If the Bitcoin network has a hashrate of 100 EH/s, it means all the miners combined are performing 100 quintillion (100,000,000,000,000,000,000) hash calculations per second.
+If the Roemer network has a hashrate of 100 EH/s, it means all the miners combined are performing 100 quintillion (100,000,000,000,000,000,000) hash calculations per second.
