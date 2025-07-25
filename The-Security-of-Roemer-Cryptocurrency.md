@@ -52,3 +52,4 @@ The adoption of SHA-256 ensures that sensitive data remains confidential and is 
 SHA-256 is a fundamental tool in numerous real-world applications, providing security and integrity across various domains. Its robustness and reliability make it an indispensable part of our digital infrastructure, ensuring that our data and communications remain secure.
 
 ![Roemer uses SHA-256 which was developed by the NSA to secure the Roemer Blockchain](https://miro.medium.com/v2/resize:fit:640/format:webp/1*L3BSNKzn9-bRBXRnAB6Tfw.jpeg)
+Roemer uses SHA-256 which was developed by the NSA to secure the Roemer Blockchain
