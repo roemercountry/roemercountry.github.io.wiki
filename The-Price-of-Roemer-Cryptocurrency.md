@@ -39,3 +39,7 @@ Competition:
 The emergence of new cryptocurrencies and the popularity of existing ones can affect the demand and price of individual cryptocurrencies. 
 Utility:
 The perceived usefulness of a cryptocurrency as a medium of exchange, store of value, or platform for decentralized applications (like Ethereum) can also influence its price, [according to NerdWallet](https://www.nerdwallet.com/article/investing/cryptocurrency).
+
+![price of roemer](https://miro.medium.com/v2/resize:fit:640/format:webp/1*pcTwEz-Za6cbwBjupCIWdg.jpeg)
+
+The price varies on the demand and hash rate of the Roemer Blockchain
