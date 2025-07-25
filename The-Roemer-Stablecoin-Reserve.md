@@ -1,1 +1,2 @@
 The Stablecoin Reserve ensures the currency of Roemer holds the amount of Roemer no matter how the mining difficulty and demand changes. This is possible using various banking partners using Stablecoins Tether (USDT) and USD Coin (USDC). Weekly audits by an independent organization ensure the Stablecoin reserve matches the price of Roemer.
+![The Roemer Stablecoin Reserve datacenter](https://miro.medium.com/v2/resize:fit:640/format:webp/1*hoOLrsyaytvrvlDoY0JUOQ.jpeg)
